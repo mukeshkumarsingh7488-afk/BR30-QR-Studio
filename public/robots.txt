@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Disallow: /
 
 Sitemap: https://br-30-qr-studio-xi.vercel.app/sitemap.xml
